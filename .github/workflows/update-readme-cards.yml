@@ -18,7 +18,7 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&rank_icon=default&show_icons=true&hide_title=true
+          options: username=${{ github.repository_owner }}&rank_icon=default&show_icons=true&hide_title=true&disable_animations=true
           path: profile/stats.svg
           token: ${{ secrets.STATS_TOKEN }}
           fail_on_error: true
