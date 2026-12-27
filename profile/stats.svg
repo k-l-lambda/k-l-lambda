@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">K.L.'s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 182, Total Commits  (last year) : 13920, Total PRs: 41, Total Issues: 66, Contributed to (last year): 10</desc>
+        <desc id="descId">Total Stars Earned: 182, Total Commits  (last year) : 13932, Total PRs: 41, Total Issues: 66, Contributed to (last year): 10</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -98,7 +98,7 @@
         }
       }
     
-          
+          * { animation-duration: 0s !important; animation-delay: 0s !important; }
         </style>
 
         
